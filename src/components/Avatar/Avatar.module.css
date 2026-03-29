@@ -1,0 +1,16 @@
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  background: #eef2ff;
+  color: #4338ca;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+.sm { width: 2rem;   height: 2rem;   font-size: var(--text-xs); }
+.md { width: 2.5rem; height: 2.5rem; font-size: var(--text-sm); }
+.lg { width: 3.5rem; height: 3.5rem; font-size: var(--text-base); }
+
+.avatar img { width: 100%; height: 100%; object-fit: cover; }

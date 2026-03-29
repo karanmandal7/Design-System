@@ -1,0 +1,14 @@
+.card {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.header  { padding: var(--space-4) var(--space-6); border-bottom: 1px solid var(--color-border); }
+.body    { padding: var(--space-6); }
+.footer  { padding: var(--space-4) var(--space-6); border-top: 1px solid var(--color-border); background: var(--color-bg-subtle); }
+
+.title    { font-size: var(--text-lg); font-weight: 600; color: var(--color-text); }
+.subtitle { font-size: var(--text-sm); color: var(--color-text-muted); margin-top: var(--space-1); }
